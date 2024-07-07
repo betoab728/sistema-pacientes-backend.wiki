@@ -59,7 +59,10 @@ luego compilo mi aplicacion typescript con el comando tsc
 una vez ejecutado para que se automatice cualquier cambio uso: tsc --watch
 tener en cuenta que debe estar configura nodemon en el archivo package.json en la seccion de scripts linea 8:  "start": "nodemon dist/index.js"
 Para el proyecto ejecute tambien lo automatizo con nodemon: nodemon dist/index.js
-si  el servidor esta correctamente programado seberia salir en la consola: database online 
+si  el servidor esta correctamente programado seberia salir en la consola: database online. De esta manera la conexion del backend con la base de datos estaria correctamente configurada.
+
+![image](https://github.com/betoab728/sistema-pacientes-backend/assets/113379472/7f7d68d3-023a-45a2-960f-df74cb766b9e)
+ 
 
 
 
