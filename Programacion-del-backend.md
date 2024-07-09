@@ -3,7 +3,7 @@ La programación del backend en express sigue la arquitectura MVC por lo que se 
 * vistas, que en este que en este caso serian las rutas.
 * controladores, que tienen los metodos para los respectivos endpoints.
 
-1. La programacion del backend ha seguido la siguiente lógica:
+La programacion del backend ha seguido la siguiente lógica:
 1. programacion del archivo: server.ts
 1. programacion de las rutas: userRoutes.ts
 1. programacion de los models - Es el mapeo de las tablas o colecciones de la base de daatos
