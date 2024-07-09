@@ -7,14 +7,14 @@ las rutas para la gestion de usuarios y login quedaron asi :
 * router.post('/login', loginUser);
 
 Probando el login:
-En postman la url seria: http://localhost:3001/api/users/login
+* En postman la url seria: http://localhost:3001/api/users/login
 en el body : 
 {
    "correo": "prueba123@gmail.com",
    "clave" :"123abc"
 }
 
-y la respuesta: 
+* y la respuesta: 
 
 {
     "message": "Usuario autenticado correctamente",
