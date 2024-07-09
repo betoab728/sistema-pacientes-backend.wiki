@@ -1,10 +1,10 @@
 Habiendo programado correctamente mis rutas, servicios y controladores, procedo a probar las rutas de mi api con postman:
 las rutas para la gestion de usuarios y login quedaron asi :
 
-router.get('/', getUsers);
-router.post('/', createUser);
-router.put('/:id', updateUser);
-router.post('/login', loginUser);
+* router.get('/', getUsers);
+* router.post('/', createUser);
+* router.put('/:id', updateUser);
+* router.post('/login', loginUser);
 
 Probando el login:
 En postman la url seria: http://localhost:3001/api/users/login
