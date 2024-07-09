@@ -8,7 +8,7 @@ las rutas para la gestion de usuarios y login quedaron asi :
 
 Probando el login:
 * En postman la url seria: http://localhost:3001/api/users/login
-en el body : 
+* en el body : 
 {
    "correo": "prueba123@gmail.com",
    "clave" :"123abc"
